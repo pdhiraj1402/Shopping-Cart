@@ -1,7 +1,7 @@
 import { BrowserRouter, Routes, Route, Link } from "react-router-dom"
-import Home from "./pages/Home"
-import CartPage from "./pages/CartPage"
-import { CartProvider, useCart } from "./context/CartContext"
+import Home from "./Pages/Home"
+import CartPage from "./Pages/CartPage"
+import { CartProvider, useCart } from "./Context/CartContext"
 
 function Navbar(){
   const { cart } = useCart()
